@@ -247,6 +247,101 @@
 // - throw = define the custom error
 
  
+// Async operations
+// javascript is synchromomous single threaded language but we can use as sync operation also by using the Settimeout.
+// eg:
+// console.log("my name")
+// setTimeout(()=>{
+//   console.log("sachamentosh")
+// }, 10000)
+// console.log("Sntosh")
+
+// map function and for each function
+// map function is used for the any multply and changes the object inside the Array then we can use the map function.
+// in that we can use reduce function also
+// in map we can use the reduce function also.
+// eg:
+// let x = [1,2,3,5,6,7,9]
+// let newArr1 = x.map(item=>{
+//   return (item * item)
+// }).reduce((x,y)=>{
+//   return x + y
+// })
+// console.log(newArr1)
+// For Each is also same but it will only iterate the value. and when using the reduce function inside the foreach it will get error.
+// eg: 
+// let x =  [2,3,4,5,6,8]
+// let newArr2 = x.forEach(item =>{
+//   return (item * item)
+// }).reduce ((x,y)=>{
+//   return (x - y)
+// })
+// console.log(newArr2)
+
+// Async Await funcion and then 
+
+
+
+// Promisses - 
+
+
+// for off and for in loop
+
+
+// callback function
+
+
+// variables = various types of variable used like let, var, const, nothing 
+// scopes = in that any value you can give only access in that scopes not get out of the scopes.
+// eg:
+//  let a = 100 
+//  function age (){
+//   let b = 200
+//   console.log(a)
+//    console.log(b)
+  
+//  }
+//  console.log(age)
+
+
+// Strings = 
+// eg:
+// let case1 = "Santosh chame"
+// console.log(case1.length)
+// let y = case1.slice(0,4)
+// console.log(y)
+// let z = case1.substring(3,7)
+
+
+// Arrays = method/ sorts 
+
+
+
+// map / Filter/ Reduce
+
+// let x = [1,3,5,6,8,10,23]
+// let newArr = x.map((item)=>{
+//    return(item * item)
+// })
+// console.log(newArr)
+
+// let filterArr = x.filter((item)=>{
+//  return (item % 2 == 0)
+// })
+// console.log(filterArr)
+
+// let reduceArr = x.reduce((newArr, filterArr)=>{
+//   return (newArr +  filterArr)
+// })
+// console.log(reduceArr)
+
+
+
+
+
+
+
+
 
 
 

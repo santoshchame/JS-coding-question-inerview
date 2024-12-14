@@ -335,6 +335,104 @@
 // })
 // console.log(reduceArr)
 
+// two types of datattyes : primitaive and non primitative
+// primitive: String, Number, Boolearn, null, undefined, Symbol, BigInt
+
+const myArr = [12,23,45,13,66,67,77,90]
+// console.log(myArr[1])
+//  myArr.push(3) -  last value add the to he list
+// myArr.pop(4)  - last value remove from the list
+// myArr.unshift(9)  - first value add to the list
+// myArr.shift(10) - first value remove from the list
+
+// console.log(myArr.includes(5));
+// console.log(myArr.indexOf(3));
+// console.log(myArr)
+
+// console.log("A ", myArr);
+
+// const myn1 = myArr.slice(1, 3)  = slice means the starts two number not taking or include the last number in that list
+// }
+// console.log(myn1);
+// console.log("B ", myArr);
+
+// const myn2 = myArr.splice(1, 3)  == in splice the both number includes 
+// console.log("C ", myArr);
+// console.log(myn2);
+
+// const myArr2= newArr(1,2,3,87,5,6,12,90)
+// console.log(myArr2)
+
+// const marvel_heros = ["thor", "Ironman", "spiderman"]
+// const dc_heros = ["superman", "flash", "batman"]
+
+// marvel_heros.push(dc_heros)
+// console.log(marvel_heros);
+// console.log(marvel_heros[3][1]);
+
+// const allHeros = marvel_heros.concat(dc_heros)
+
+
+// by using the spread operator and concat mehod we can add two array.
+// const all_new_heros = [...marvel_heros, ...dc_heros]
+// console.log(all_new_heros);
+
+// const another_array = [1, 2, 3, [4, 5, 6], 7, [6, 7, [4, 5]]]   = for every number of differnt array formt we can add means we cn do [].flat(infiniy)] method
+// const real_another_array = another_array.flat(Infinity)
+// console.log(real_another_array);
+
+// singleton
+// Object.create
+
+// object literals
+
+// const mySym = Symbol("key1")
+// const JsUser = {
+//     name: "Hitesh",
+//     "full name": "Hitesh Choudhary",
+//     [mySym]: "mykey1",
+//     age: 18,
+//     location: "Jaipur",
+//     email: "hitesh@google.com",
+//     isLoggedIn: false,
+//     lastLoginDays: ["Monday", "Saturday"]
+// }
+
+// console.log(JsUser.email)
+// console.log(JsUser["email"])
+// console.log(JsUser["full name"])
+// console.log(JsUser[mySym])
+
+
+// function 
+
+// function myfullname(){
+//         console.log("H");
+//         console.log("S");
+//         console.log("A");
+//         console.log("N");
+//         console.log("T");
+//         console.log("O");
+//         console.log("S");
+//         console.log("H");
+
+// }
+// console.log(myfullname)
+// myfullname()
+
+// function addTwoNumbers(number1, number2){
+//     console.log(number1 + number2);
+//  }
+//  console.log(addTwoNumbers(2,4))
+
+
+
+
+
+
+
+
+
 
 
 

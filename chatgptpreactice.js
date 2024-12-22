@@ -244,18 +244,496 @@
 
 // how to clculate number between two dates
 
+// how do you pass a string into a date object
+// const date = new Date('2024-11-25T10:00:00');
+// console.log(date);
 
 
 
 
+/////////////////////////////////////////////////////////////
+
+//  Array topic  = most imp topic interview point of view =  main = []
+const myArr = [1,2,3,5,7,5,4]
+// console.log(myArr[2])
+// myArr.push(9)
+// myArr.pop(1)
+// myArr.includes(4)
+// console.log(myArr.includes(2))
+// console.log(myArr.indexOf(5))
+// myArr.shift(20)    /////////////              remove from the first point
+// myArr.unshift(12)  ///////////////            add in the first point
+// console.log(myArr)
+
+//  slice and  splice difernce in slice we can exclude the 
+// const myArr1= myArr.slice(1,3)
+// // console.log(myArr.slice(1,3))
+// console.log(myArr1)
+// console.log(myArr)
+// const myArr2 = myArr.splice(1,3)
+// console.log(myArr2)
+
+//   NotE :  from that point we can conclude that slice is nothing but the excluding first element o include last bt in splice we can take value from both end pints.
+
+// const bollywood = ["Salamans" , "Sharukh", "Vijrant"]
+// const Tollywood = ["vijay", "kkr", "RRRRR" , "kghf"]
+
+// const hollywood = bollywood.concat(Tollywood)
+// console.log(hollywood)
+
+// const another_array = [1, 2, 3, [4, 5, 6], 7, [6, 7, [4, 5]]]
+
+// const real_another_array = another_array.flat(Infinity)
+// console.log(real_another_array);
+
+// chatgpt question
+
+// how do you remove duplicates from an array
+// const removeduplicate = [12,23,1,23,12,32,33,23,12,23,44]
+
+// function removeduplicate(newArr){
+//     return [...new Set (newArr)]
+// }
+// console.log(removeduplicate([12,23,1,23,12,32,33,23,12,23,44]))
+
+// how do you find largest and smallest number from the Array
+// const number = [12,34,1,33,42,11,21,12,65]
+// console.log(Math.max(...number))
+// console.log(Math.min(...number))
+// console.log(Math.random(...number))
+// console.log(Math.round(...number))
+
+// if i want to check only specific value from that array how i can include or not
+// const Arr = [1,2,3,221,21,12,23]
+// console.log(Arr.includes(1))
+// console.log(Arr.includes(43))
+
+// if i will give compliated array how you can sort that array or flatten the nexted array
+// const Arr = [12,23,[23,3,4,5,[23,45,67,[243,35,2133,22,]]]]
+// console.log(Arr.flat(Infinity))
+
+// how do you reverse an array wihout chaging an original array
+// const Arr = [1,2,3,4,5]
+// const resultArr = [...Arr].reverse()
+// console.log(resultArr)
+
+// const newArr = [1,2,4,3,2,1,4,5]
+// const newArr2 = [...newArr].reverse()
+// console.log(newArr2)
+
+// merge two array we can do by spred operator as well as concat method
+// const arr1 = [1,2,3,5,5,5]
+// const arr2 = [3,4,6,7,8,9]
+// const newArr = [...arr1, ...arr2]
+// console.log(newArr)
+
+// const newArr3 = arr1.concat(arr2)
+// console.log(newArr3)
+
+// how do you find the intersection of two array common part findout
+// function intersect(arr1, arr2) {
+//     return arr1.filter(item => arr2.includes(item));
+//   }
+//   console.log(intersect([1, 2, 3], [2, 3, 4])); // [2, 3]
+  
+// how to find the union of the two array
+// function unionofArray (arr1, arr2){
+
+//     return [(new Set([...arr1, ...arr2]))]
+// }
+// console.log(unionofArray([1,2,3,4],[1,2,3,5,6,7]))
+
+// two arrays are equal 
+// function areArraysEqual(arr1, arr2) {
+//     if (arr1.length !== arr2.length) return false;
+//     return arr1.every((val, index) => val === arr2[index]);
+//   }
+//   console.log(areArraysEqual([1, 2, 3], [1, 2, 3])); // true
+//   console.log(areArraysEqual([1, 2, 3], [3, 2, 1])); // false
+
+// find missing consecutive number in an array
+// function findmissing (){
+//     const n = arr.length + 1; 
+//     const expectedSum = (n * (n + 1)) / 2;
+//     const actualSum = arr.reduce((sum, num) => sum + num, 0);
+//     return expectedSum - actualSum;
+// }
+// console.log(findmissing([1, 2, 4, 5, 6])); 
+  
+// how o find on non repeating array 
+// function nonrepeating (arr){
+//     return arr.find(num => arr.indexOf(num) == arr.lastIndexOf(num));
+// }
+// console.log(nonrepeating([1,2,3,3,4,5,6,5,4]))
+
+// how to remove specific number from given array.
+// function removeelemnet (arr, elem){
+//     return arr.filter(item => item !== elem);
+// }
+// console.log(removeelemnet([1, 2, 3, 4], 3));
+// remove the specific number of element
+
+// function removeelem (){
+//     return arr.filter(item => item !==elem );
+// }
+// console.log(removeelem([3,2,5,7], 2))
+
+// how to create the deep copy of an array.
+// const arr = [[1,2,3,4],[3,4,5,6]]
+// const deepcopy = JSON.parse(JSON.stringify(arr))
+// console.log(deepcopy)
+
+//////////////////////////////////////////////////////////////////////
+
+//  Object topic  = most imp topic interview point of view =  main = []
+// const mysum = mysymbol("Key")
+// console.log(mysum)
+
+// const regularUser = {
+//     email: "some@gmail.com",
+//     fullname: {
+//         userfullname: {
+//             firstname: "hitesh",
+//             lastname: "choudhary"
+//         }
+//     }
+// }
+
+// console.log(regularUser.fullname.userfullname.lastname);
+
+// const obj1 = {1: "a", 2: "b"}
+// const obj2 = {3: "a", 4: "b"}
+// const obj4 = {5: "a", 6: "b"}
+
+// const obj3 = {...obj1, ...obj2}
+// console.log(obj3)
+
+// const users = [
+//     {
+//         id: 1,
+//         email: "h@gmail.com"
+//     },
+//     {
+//         id: 1,
+//         email: "h@gmail.com"
+//     },
+//     {
+//         id: 1,
+//         email: "h@gmail.com"
+//     },
+// ]
+// console.log(users[1].email)
+
+// how do you clone in your object in js
+// const obj = { a: 1, b:{c: 2}}
+
+// const shallowCopy = { ...obj }
+// const deepcopy = JSON.parse(JSON.stringify(obj))
+
+// console.log(shallowCopy)
+// console.log(deepcopy)
+
+// how to merge 2 object
+// const obj1 = {a:1, b:2}
+// const Obj2 = {c:2, d:5}
+
+// // const obj3 = {...obj1, ...Obj2}
+// const obj3 = 
+// console.log(obj3)
+
+// how to check property exist or not 
+// const obj = {a:2, b:3, c:4, d:6}
+// console.log('a' in obj)
+// console.log(obj.hasOwnProperty('b'))
+// console.log(obj.hasOwnProperty('e'))
+
+// how do you iterate over an object.
+// const obj = {a:1, b:3}
+// for (const key in obj){
+//     console.log(key, obj[key])
+// }
+// Object.keys(obj).forEach(key => console.log(key, obj[key]));
+
+// how to get the key, values, enteries 
+// const obj = {a:1, b:3, c:5}
+
+// console.log(Object.keys(obj))
+// console.log(Object.values(obj))
+// console.log(Object.entries(obj))
+
+// how do you freeze or seal this itme value
+// const obj = {a:2}
+// Freeze: Prevents modifications and additions - in that we cant get modified value
+// Object.freeze(obj)
+// obj.a = 3
+// console.log(obj.a)
+// Seal: Prevents additions but allows modifications - in that we get the modified value but we cant add other value
+//  const obj = {a:3}
+//  Object.seal(obj)
+//  obj.a = 4
+//  obj.b = 5
+// //  const Obj2 = {b:4}
+//  console.log(obj.a)
+//  console.log(obj.b)
+// //  console.log(Obj2.b)
 
 
+// how to create object without propotype
+// const obj = Object.create(null);
+// console.log(Object.getPrototypeOf(obj)); // null
 
+// how do you check two object are equal
+// function isEqual(obj1, obj2){
+//     return JSON.stringify(obj1) === JSON.stringify(obj2);
+// }
+// console.log(isEqual({a:1,b:2},{a:1,b:2}))
+// console.log(isEqual({a:2,c:4},{c:2,d:6}))
 
+// how do you desturucture an objcet
+// const obj = {name: "santosh", age: 29}
+// console.log(obj.name)
 
+// how we can dynamically access or Set Properties of an object
+// const obj = {a:1}
+// const propertyname = 'b'
+// //Dynamically set a property 
+// obj[propertyname] = 2
+// console.log(obj)
+// // Dynamically access a property
+// console.log(obj[propertyname])
 
+// how to count the number in object
+// const obj = { a: 1, b: 2, c: 3 };
+// console.log(Object.keys(obj).length); // 3
 
+///////////////////////////////////////////////////////////////////////////////
 
+//  Function topic  = most imp topic interview point of view =  main = []
+// function abc (){
 
+// }
+// abc ();
+// ()  ============ parameters that can pass in the function
+// abc ()  ============= this nothing but the arguments what we can display.
 
+// what are first class function provide the example :
+// JavaScript treats functions as first-class citizens, meaning functions can be assigned to variables, passed as arguments, and returned from other functions.
+// const greet = () => "Hello world"
+// const sayHello = greet
+// console.log(sayHello ())
+// simlify first class functoion is nothing but that the first class icrizens and it treated like fucions can be assigned to variables , passed as an arguments and returned o from other functions.
+
+// differnce between the function declaration and function expression 
+// function greet (){
+//     console.log("Hello World")
+// }                 ============>>>>>>>>>>>>>>> function declarations
+
+// const greet = function (){
+//     return ("Hello")
+// }                 =============>>>>>>>>>>>>>>>>  function Expressions
+
+// what is purpose of this Keyword
+// The this keyword in JavaScript refers to the context in which a function is executed. Its value depends on how the function is called
+// const obj = {
+//     name: 'Alice',
+//     greet() {
+//       return `Hello, ${this.name}`;
+//     },
+//   };
+//   console.log(obj.greet());
+
+// What is arrow function and what s differnce between the Arrow and normal function.
+// const regularfunction = function (x){
+//      return (x * 2)
+// }
+// const arrowfunction = (y)=>{console.log(y*2)}
+// console.log(regularfunction(3))
+// console.log(arrowfunction(6))
+// first syntax is simple and more compress of arrow function and for normal function it is standard.
+// in arrow lexical binding and for normal dynamically binding.
+// in arrow does not have argument object and for normal have argument object.
+
+// How do you create a function that accepts a variable number of arguments
+// function sum(...args) {
+//     return args.reduce((total, num) => total + num, 0);
+//   }
+  
+//   console.log(sum(1, 2, 3));
+
+// what is callback function =  function inside and another funcion takes as an argument.
+// function call (abc){
+//     const a= "Hello"
+//     console.log(abc)
+//     console.log(a)
+// }
+// console.log(call())
+
+// how do you implement a function with a default parameter:
+// function greet(name= 'greet') {
+//     return 'Hello, $(name)'
+// }
+// console.log(greet())
+
+// how do clousres work in js = function with its lexical comonent is known as clousres , lexical componen means the function inside ndoher function a an argument passing is known as lexical 
+// function coutervalue (){
+//     let count = 10
+//     sample1 =  count +1 
+//     return function () {
+//         count ++
+//        return count
+//     }
+// }
+
+// differce between call , apply and bind in javascript.
+// call = invoke the function immediately, Aruments passed immediately, Syntax: function.call(thisArg, arg1, arg2, ...)
+// apply = invoke the function immeditaely, Arguments passed as a array, Syntax: function.apply(thisArg, [argsArray])
+// bind = Returns a new function with this bound to the specified value. The function is not invoked immediately. Arguments: Passed individually, Syntax: function.bind(thisArg, arg1, arg2, ...)
+
+// const obj = {num: 2}
+// function multiply(factor){
+//  return this.num * factor
+// }
+// console.log(multiply.call(obj,3))
+// console.log(multiply.apply(obj,[4]))
+// const boundMultiply = multiply.bind(obj);
+// console.log(boundMultiply(5))
+
+// how do you implement curring in javascript = currying is nothing but the funtion wih muliple arguments is ransfored as a series of funtion
+// function add(a) {
+//     return function (b) {
+//       return a + b;
+//     };
+//   }
+
+// how do you memoize a function = optimizing a performance or caching the result if again and again same arguments cached result with return result as a recalculatig it.
+
+// What is differnce between thesynchronomous and async function.
+// synchronous: blocking : Tasks are executed one at a time in the order they appear. Each task blocks the next one until it completes.
+// Async: not blocking : Tasks can be started and paused, allowing other tasks to run without waiting for the current one to complete
+// Synchronous
+// function syncFunction() {
+//     console.log('Synchronous function');
+//   }
+  
+//   // Asynchronous
+//   async function asyncFunction() {
+//     const result = await new Promise((resolve) =>
+//       setTimeout(() => resolve('Asynchronous function'), 1000)
+//     );
+//     console.log(result);
+//   }
+//   syncFunction();
+//   asyncFunction();
+
+//  how do you create self invoing function in js
+// (function () {
+//     console.log('IIFE executed!');
+//   })();
+
+// how do you hadle error inside and function
+// by using try and catch method we can handle the error inside the function.
+
+// function safeDivision(a, b) {
+//     try {
+//       if (b === 0) throw new Error('Division by zero');
+//       return a / b;
+//     } catch (error) {
+//       return error.message;
+//     }
+//   }
+
+// How do you define and use an async function
+// async function fetchData() {
+//     const data = await fetch('https://jsonplaceholder.typicode.com/posts');
+//     const result = await data.json();
+//     console.log(result);
+//   }
+  
+//   fetchData();
+
+///////////////////////////////////////////////////////////////////////////////////
+
+//  Scope topic  = most imp topic interview point of view =  main = []
+
+// type of scope in javascript
+// global, function , block
+
+// Differnce between the var , let and const
+
+// differnce between local and global scope.
+
+// what happens when we can decalre without the var,let and const
+// function test() {
+//     a = 10; // Declares a global variable
+//   }
+  
+//   test();
+//   console.log(a); // 10
+// Declaring variables without var, let, or const creates an implicit global variable (not recommended). Use strict mode ('use strict';) to prevent this.
+  
+// example of variable shaddowing =
+// let x = 10 
+// function shaddow (){
+//     let x = 20
+//     console.log(x)
+// }
+// console.log(shaddow())
+// console.log(x)
+
+// scope chaining work : Explanation: JavaScript searches for variables from the inner scope to the outer scope (scope chain).
+
+// how does block scope work
+// {
+//     let blockScoped = 'I am block-scoped';
+//     console.log(blockScoped); // 'I am block-scoped'
+//   }
+
+//  variable declared both locally and globally
+// let x = 10
+// function text (){
+//     let x = 20
+//     console.log(x)
+// }
+// console.log(x)
+
+// how does function declaration and function expression works simultaneously
+
+//  how does leical scope work : Explanation: Lexical scope means a function's scope is determined by its position in the code, not by the runtime call stack.
+
+// what is scope of function declared inside its anoher function : Explanation: The inner function can access variables in its parent function's scope.
+
+// How do handle arrow function in scope =
+// const obj = {
+//     name: 'Alice',
+//     greet: () => {
+//       console.log(this.name); // undefined (arrow functions do not bind their own `this`)
+//     },
+//   };
+  
+//   obj.greet();
+  
+/////////////////////////////////////////////////////////////////////////////////////////
+
+//  This And Arrow Function in JS  topic  = most imp topic interview point of view =  main = []
+
+// This is for used for the current context refer and print that value those in block
+// browser global object is = Window othes are like = node,django
+
+// What is the value of this in JavaScript?
+// Explanation: The value of this depends on where and how a function is called.
+// In global scope: this refers to the global object (window in browsers, global in Node.js).
+// In a method: this refers to the object that owns the method.
+// In a function: this refers to the global object in non-strict mode and undefined in strict mode.
+// In an arrow function: this is lexically inherited from the enclosing context.
+
+// How can you determine the value of this in a function?
+// Answer: Follow these rules:
+// Global scope: this is the global object (window/global) unless in strict mode, where it is undefined.
+// Inside methods: this refers to the object the method is called on.
+// Inside arrow functions: this is inherited from the surrounding scope.
+// Explicitly set: Use call, apply, or bind.
+
+///////////////////////////////////////////////////////////////////////////////
+
+//  Loops in JS  topic  = most imp topic interview point of view =  main = []
 

@@ -7,13 +7,12 @@
 // var can redeclred
 // const can not be reassigned
 
-
 // temporal dead zone = let and const is hoisted but not initalized it goes on the temporal dead zone. == declared but the not display valueknown as dead zone.
 // hoisted concept = we can declare the variable and functon top of the block scope or declartion scope during their compilation phase or execution phase.
 // console.log(a)
 // var a=5   =  hoisted but fist time it gives the undefined
-// let a=6  = hoisted but gives error because they can initalized this value 
-// const a= 7 = hoisted but gives error because they can initalized this value 
+// let a=6  = hoisted but gives error because they can initalized this value
+// const a= 7 = hoisted but gives error because they can initalized this value
 // with  function hoised = is fully hoisted
 // santosh()
 // function santosh(){
@@ -22,14 +21,14 @@
 
 // const obj = { name: "John" };
 //  obj.name = "Doe";
-// console.log(obj.name); 
-// block scoping 
+// console.log(obj.name);
+// block scoping
 // function abc (){
 //    if(true){
 //         var z= 100;
 //         let y= 50;
 //    }
-//    console.log(y); // refernce error get because let is block scope balue is not outside of scope 
+//    console.log(y); // refernce error get because let is block scope balue is not outside of scope
 //    console.log(z); // print value because it is global scope
 // }
 // abc()
@@ -67,7 +66,7 @@
 // console.log(typeof null);      // "object"
 // console.log(typeof undefined); // "undefined"
 
-// differnce between ==  &&  === 
+// differnce between ==  &&  ===
 // console.log(5 == "5") // true losse equality so it can not check data type
 // console.log(5 === "5")  //false strict equality so it can check data type
 
@@ -76,7 +75,7 @@
 
 // type of null gets as object
 // console.log(typeof NaN)  // number prints not a number is also type of number
-// mutable - modified after creation like object,array,function 
+// mutable - modified after creation like object,array,function
 // immutable - we can not modified after creation like number,boolean,bigint,null,undefined,string
 
 // console.log([] + {}); // ?
@@ -85,7 +84,7 @@
 // console.log(big + 1n)
 
 // differnce betweeen the shallow copy and deep copy
-// shallow copy works like  it gives the copy of the original array means it is nexted aray it will only give orinal && spread operator like we can expand value or spread that value (...)  
+// shallow copy works like  it gives the copy of the original array means it is nexted aray it will only give orinal && spread operator like we can expand value or spread that value (...)
 // deep copy works likes it gives completly differnt value it works like json.oarse(json.stringify) usng the JSON.parse(JSON.stringify(obj))
 // const obj = { a: 1, b: { c: 2 } };
 // const shallowCopy = { ...obj };
@@ -100,7 +99,7 @@
 // console.log(1 + "2" + 3);  // 123
 // console.log(1 + 2 + "3");  // 33
 // console.log("1" + 2 + 3);   // 123
-// console.log("1" + 2 - 3)   // 9 
+// console.log("1" + 2 - 3)   // 9
 // console.log(4 - '2' - 3)   // -1
 
 //////////////////////////////////////////////////////////////////////////////////////////
@@ -149,13 +148,13 @@
 // return Array.from(new Set(str)).join('');
 // }
 
-// types of strings 
+// types of strings
 // console.log("Hello".charAt(1))
 // console.log("Hello".indexOf("e"))
 // console.log("Hello world".lastIndexOf('l'))
 // console.log("Hello world".startsWith("wor"))
 
-// template litral = creates dynamic strings 
+// template litral = creates dynamic strings
 // const name1="john";
 // console.log(Hello, ${name1});
 
@@ -187,7 +186,7 @@
 //     return Math.random() * (max-min) + min
 // }
 // console.log(randomnumber(1,10))
-  
+
 // console.log((255).toString(16))    //binary,octal.hexadecimal
 
 // function roundToDecimal(num, decimals) {
@@ -203,7 +202,7 @@
 //     }
 //     return guess;
 //   }
-//   console.log(squareRoot(16)); 
+//   console.log(squareRoot(16));
 
 // find sum of digits of number
 // function sumdigit(num){
@@ -219,7 +218,7 @@
 // console.log(Math.floor(4.9))
 // console.log(Math.pow(2,3))
 
-// how to determine function in even or not 
+// how to determine function in even or not
 // function even(num){
 //     return num % 2 == 0
 // }
@@ -248,13 +247,10 @@
 // const date = new Date('2024-11-25T10:00:00');
 // console.log(date);
 
-
-
-
 /////////////////////////////////////////////////////////////
 
 //  Array topic  = most imp topic interview point of view =  main = []
-const myArr = [1,2,3,5,7,5,4]
+const myArr = [1, 2, 3, 5, 7, 5, 4];
 // console.log(myArr[2])
 // myArr.push(9)
 // myArr.pop(1)
@@ -265,7 +261,7 @@ const myArr = [1,2,3,5,7,5,4]
 // myArr.unshift(12)  ///////////////            add in the first point
 // console.log(myArr)
 
-//  slice and  splice difernce in slice we can exclude the 
+//  slice and  splice difernce in slice we can exclude the
 // const myArr1= myArr.slice(1,3)
 // // console.log(myArr.slice(1,3))
 // console.log(myArr1)
@@ -335,7 +331,7 @@ const myArr = [1,2,3,5,7,5,4]
 //     return arr1.filter(item => arr2.includes(item));
 //   }
 //   console.log(intersect([1, 2, 3], [2, 3, 4])); // [2, 3]
-  
+
 // how to find the union of the two array
 // function unionofArray (arr1, arr2){
 
@@ -343,7 +339,7 @@ const myArr = [1,2,3,5,7,5,4]
 // }
 // console.log(unionofArray([1,2,3,4],[1,2,3,5,6,7]))
 
-// two arrays are equal 
+// two arrays are equal
 // function areArraysEqual(arr1, arr2) {
 //     if (arr1.length !== arr2.length) return false;
 //     return arr1.every((val, index) => val === arr2[index]);
@@ -353,14 +349,14 @@ const myArr = [1,2,3,5,7,5,4]
 
 // find missing consecutive number in an array
 // function findmissing (){
-//     const n = arr.length + 1; 
+//     const n = arr.length + 1;
 //     const expectedSum = (n * (n + 1)) / 2;
 //     const actualSum = arr.reduce((sum, num) => sum + num, 0);
 //     return expectedSum - actualSum;
 // }
-// console.log(findmissing([1, 2, 4, 5, 6])); 
-  
-// how o find on non repeating array 
+// console.log(findmissing([1, 2, 4, 5, 6]));
+
+// how o find on non repeating array
 // function nonrepeating (arr){
 //     return arr.find(num => arr.indexOf(num) == arr.lastIndexOf(num));
 // }
@@ -438,10 +434,10 @@ const myArr = [1,2,3,5,7,5,4]
 // const Obj2 = {c:2, d:5}
 
 // // const obj3 = {...obj1, ...Obj2}
-// const obj3 = 
+// const obj3 =
 // console.log(obj3)
 
-// how to check property exist or not 
+// how to check property exist or not
 // const obj = {a:2, b:3, c:4, d:6}
 // console.log('a' in obj)
 // console.log(obj.hasOwnProperty('b'))
@@ -454,7 +450,7 @@ const myArr = [1,2,3,5,7,5,4]
 // }
 // Object.keys(obj).forEach(key => console.log(key, obj[key]));
 
-// how to get the key, values, enteries 
+// how to get the key, values, enteries
 // const obj = {a:1, b:3, c:5}
 
 // console.log(Object.keys(obj))
@@ -477,7 +473,6 @@ const myArr = [1,2,3,5,7,5,4]
 //  console.log(obj.b)
 // //  console.log(Obj2.b)
 
-
 // how to create object without propotype
 // const obj = Object.create(null);
 // console.log(Object.getPrototypeOf(obj)); // null
@@ -496,7 +491,7 @@ const myArr = [1,2,3,5,7,5,4]
 // how we can dynamically access or Set Properties of an object
 // const obj = {a:1}
 // const propertyname = 'b'
-// //Dynamically set a property 
+// //Dynamically set a property
 // obj[propertyname] = 2
 // console.log(obj)
 // // Dynamically access a property
@@ -523,7 +518,7 @@ const myArr = [1,2,3,5,7,5,4]
 // console.log(sayHello ())
 // simlify first class functoion is nothing but that the first class icrizens and it treated like fucions can be assigned to variables , passed as an arguments and returned o from other functions.
 
-// differnce between the function declaration and function expression 
+// differnce between the function declaration and function expression
 // function greet (){
 //     console.log("Hello World")
 // }                 ============>>>>>>>>>>>>>>> function declarations
@@ -557,7 +552,7 @@ const myArr = [1,2,3,5,7,5,4]
 // function sum(...args) {
 //     return args.reduce((total, num) => total + num, 0);
 //   }
-  
+
 //   console.log(sum(1, 2, 3));
 
 // what is callback function =  function inside and another funcion takes as an argument.
@@ -574,10 +569,10 @@ const myArr = [1,2,3,5,7,5,4]
 // }
 // console.log(greet())
 
-// how do clousres work in js = function with its lexical comonent is known as clousres , lexical componen means the function inside ndoher function a an argument passing is known as lexical 
+// how do clousres work in js = function with its lexical comonent is known as clousres , lexical componen means the function inside ndoher function a an argument passing is known as lexical
 // function coutervalue (){
 //     let count = 10
-//     sample1 =  count +1 
+//     sample1 =  count +1
 //     return function () {
 //         count ++
 //        return count
@@ -614,7 +609,7 @@ const myArr = [1,2,3,5,7,5,4]
 // function syncFunction() {
 //     console.log('Synchronous function');
 //   }
-  
+
 //   // Asynchronous
 //   async function asyncFunction() {
 //     const result = await new Promise((resolve) =>
@@ -648,7 +643,7 @@ const myArr = [1,2,3,5,7,5,4]
 //     const result = await data.json();
 //     console.log(result);
 //   }
-  
+
 //   fetchData();
 
 ///////////////////////////////////////////////////////////////////////////////////
@@ -666,13 +661,13 @@ const myArr = [1,2,3,5,7,5,4]
 // function test() {
 //     a = 10; // Declares a global variable
 //   }
-  
+
 //   test();
 //   console.log(a); // 10
 // Declaring variables without var, let, or const creates an implicit global variable (not recommended). Use strict mode ('use strict';) to prevent this.
-  
+
 // example of variable shaddowing =
-// let x = 10 
+// let x = 10
 // function shaddow (){
 //     let x = 20
 //     console.log(x)
@@ -709,9 +704,9 @@ const myArr = [1,2,3,5,7,5,4]
 //       console.log(this.name); // undefined (arrow functions do not bind their own `this`)
 //     },
 //   };
-  
+
 //   obj.greet();
-  
+
 /////////////////////////////////////////////////////////////////////////////////////////
 
 //  This And Arrow Function in JS  topic  = most imp topic interview point of view =  main = []
@@ -737,9 +732,155 @@ const myArr = [1,2,3,5,7,5,4]
 
 //  Loops in JS  topic  = most imp topic interview point of view =  main = []
 
+// if you want brak some points and after that you want continue to that so need continue.
+//  Differnt Types of loops in javascript : 
+// for loop
+// while loop
+// do...while loop
+// for...in loop
+// for...of loop
+
+// let index = 0
+// while (index <= 10) {
+//     console.log(`Value of index is ${index}`);
+//     index = index + 2
+// }
+
+// let score = 11
+// do {
+//     console.log(`Score is ${score}`);
+//     score++
+// } while (score <= 10);
+
+// Chapter 1 : For Loop :
+// for loop syntax 
+
+// const Array = ["Santosh", "Ramesh","Raju"]
+// for ( i<Array.length, i++){
+//     if (i == "Santosh"){
+//      console.log("print the santosh")
+//     }
+// }
+
+// for (let i=0; i <= 10; i++){
+//     console.log("print the all values")
+//     for (let j= 1; j <=11; j++){
+//         console.log("print the inner loop")
+//     }
+// }
+
+// chapter 2 : While loop and Do While loop
+ 
+// let index= 0
+// while (index<10){
+//     console.log(`print the values of while loop ${index}`)
+//     index = index + 2
+// }
+
+// Do While loop : After do works and after that while wprks.
+// use of that if you want print first and ater that display the value then that used 
+
+// let index = 0
+// do {
+//  console.log(`print the values of ${index}`)
+//  index ++
+// } while(index < 10)
+
+// Chapter 3 : Higher Order Array Loop
+// for off loop / for in loop / for each loop is there
+
+// for off loop if you have array
+// const num = [1,2,3,4,5,6]
+// for (const number of num){
+//     console.log(`print the number of ${number}`)
+// }
+
+// For in loop if you have he object
+
+// For each loop 
+
+
+
+
+
+
+
+
+
 
 ///////////////////////////////////////////////////
 
 //  Control flow  in JS  topic  = most imp topic interview point of view =  main = []
 
-// how we can start
+// what are control flow statements
+// control flow means determines the how the order can be executed.
+// conditionl statements: if, else if, else, switch
+// loops: for loop, do while loop, while loop
+// branching statements: switch break, continue, return
+
+// this is Switch case scenario
+// const month = "jan";
+// switch (month) {
+//   case "jan":
+//     console.log("print the jan");
+//     break;
+//   case "feb":
+//     console.log("print the feb");
+//     break;
+//   case "march":
+//     console.log("print the mrch");
+//     break;
+//   case "april":
+//     console.log("print the april");
+//     break;
+//   default:
+//     console.log("nothing last option");
+//     break;
+// }
+
+//  if else if condition 
+// const a = 1
+// if (a=1){
+// console.log("jan month will disply")
+// }
+// else{
+//     console.log("month will not diaplay")
+// }
+
+// what is differce between if else condition and switch condition
+// if else is used for the small number of conditions or complex XPathExpression
+// switch we can use when multiple discrie values in single variable
+
+// write a program is num posiive , negative , equal
+// const num = 0
+// if (num<0){
+//     console.log("number is negative")
+// } else if (num>0){
+// console.log("positive number")
+// }else{
+//     console.log("equal to zero")
+// }
+
+// you cant use break then it directly print all values below the success answer gets.
+// write a program Ternary operator even or not 
+
+// const num = 4
+// const result = num % 2 === 0 ? "even" : "odd"
+// console.log(result)
+
+// what happens when you can use break in loop
+// it will brak the loop /  The break statement immediately exits the loop.
+
+// what is the use of continue works like
+// The continue statement skips the current iteration and moves to the next one.
+
+// what is the defult case works
+// default is working like that if none of the case is not execute then it will goes to he default block and print.apply
+
+// how does try and catch is executed in control flow.
+// When an error occurs inside a try block, the catch block executes, bypassing the remaining code in try
+
+// how do while works 
+// A do...while loop executes the code block at least once before checking the condition.
+
+//////////////////////////////////////////////////////////////
